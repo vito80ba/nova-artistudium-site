@@ -1,0 +1,9 @@
+# Le didascalie delle foto nascono dal nome del file:
+#   "201711 Sulle ali della musica1.jpg" -> "Sulle ali della musica, novembre 2017"
+# Qui si correggono i nomi che nel file non si possono scrivere bene.
+- da: sullacqua
+  a: sull’acqua
+- da: GioiaDelColle
+  a: Gioia del Colle
+- da: Vallisa-dal
+  a: Vallisa-Dal

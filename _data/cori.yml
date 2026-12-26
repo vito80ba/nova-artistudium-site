@@ -1,0 +1,19 @@
+# I tre cori, usati in home, menu, pagina "Ascolta e guarda" e in fondo alle pagine dei cori.
+- nome: Coro di voci bianche
+  url: /coro-di-voci-bianche/
+  galleria: /galleria-coro-vocibianche/
+  foto: /assets/img/home/voci-bianche.jpg
+  alt: Il coro di voci bianche canta all'aperto con le mani intorno alla bocca, a Lecce nel 2010
+  testo: Bambini e ragazzi che frequentano, o hanno frequentato, i corsi musicali dell’Associazione.
+- nome: Coro giovanile Imelda Cowdrey
+  url: /coro-giovanile-imelda-cowdrey/
+  galleria: /galleria-coro-giovanile/
+  foto: /assets/img/home/giovanile.jpg
+  alt: Il coro giovanile canta in chiesa con le cartelle blu, nel 2013
+  testo: Un repertorio specifico per il proprio organico e una lunga esperienza nata nel coro di voci bianche.
+- nome: Coro Sudcontrocanto
+  url: /coro-sudcontrocanto/
+  galleria: /galleria-sudcontrocanto/
+  foto: /assets/img/home/sudcontrocanto.jpg
+  alt: Il coro Sudcontrocanto canta in un cortile di Lecce con le cartelle rosse, nel 2007
+  testo: In concerto dal 1975, dalla polifonia sacra e profana alla musica popolare.

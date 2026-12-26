@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if page.url == "/" %}{% assign titolo = site.title %}{% else %}{% assign titolo = page.title | append: " – " | append: site.title %}{% endif %}
+  {% assign descrizione = page.descrizione | default: site.description %}
+  {% assign immagine = page.foto | default: "/assets/img/home/apertura.jpg" | uri_escape %}
+  <title>{{ titolo }}</title>
+  <meta name="description" content="{{ descrizione | escape }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url | remove: 'index.html' }}">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  <meta property="og:title" content="{{ titolo | escape }}">
+  <meta property="og:description" content="{{ descrizione | escape }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url | remove: 'index.html' }}">
+  <meta property="og:image" content="{{ site.url }}{{ immagine }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="shortcut icon" href="/assets/img/favicon.ico">
+  <link rel="preload" href="/assets/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/stile.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body>
+  {% include header.html %}
+  <main id="contenuto" tabindex="-1">
+{{ content }}
+  </main>
+  {% include footer.html %}
+</body>
+</html>
