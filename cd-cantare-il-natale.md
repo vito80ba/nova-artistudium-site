@@ -1,15 +1,15 @@
 ---
 layout: default
 title: Cantare il Natale (2006)
-disabilita_colonna: true
+larga: true
 cover: "/assets/img/cover-cantare-il-natale.jpg"
 brani:
     - nome: In viaggio
       autore: Anonimo - Delfrati
       estratto: Tradizionale del Venezuela
       path: "/assets/audio/cantare-il-natale/01-In viaggio.mp3"
-    - nome: Joy to the world	Holford
-      autore: Händel
+    - nome: Joy to the world
+      autore: Händel - Holford
       estratto: 
       path: "/assets/audio/cantare-il-natale/02-Joy to the world.mp3"
     - nome: Adorar al Niño
@@ -49,7 +49,7 @@ brani:
       estratto: 
       path: "/assets/audio/cantare-il-natale/11-A Song of Peace.mp3"
     - nome: Ave Maria
-      autore: F. De Andrè
+      autore: F. De André
       estratto: da «La Buona Novella»
       path: "/assets/audio/cantare-il-natale/12-Ave Maria De Andre.mp3"
     - nome: Los Reyes Magos

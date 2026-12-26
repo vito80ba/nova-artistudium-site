@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Trasparenza
+classe: registro
 permalink: /lassociazione/trasparenza/index.html
 ---
 

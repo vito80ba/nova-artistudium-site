@@ -1,0 +1,19 @@
+---
+layout: base
+---
+<article class="fascia pagina">
+  <h1>{{ page.title }}</h1>
+  <img class="pagina-foto" src="{{ page.foto | uri_escape }}" alt="{{ page.foto_alt | escape }}">
+  <div class="testo">
+{{ content }}
+    <p><a class="bottone" href="{{ page.galleria }}">Guarda la galleria fotografica</a></p>
+  </div>
+</article>
+<nav class="fascia altri" aria-labelledby="altri-cori">
+  <h2 id="altri-cori">Gli altri cori</h2>
+  <ul>
+    {% for c in site.data.cori %}{% unless c.url == page.url %}
+    <li><a href="{{ c.url }}">{{ c.nome }}</a></li>
+    {% endunless %}{% endfor %}
+  </ul>
+</nav>

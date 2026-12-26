@@ -1,0 +1,71 @@
+---
+layout: base
+---
+<section class="apertura">
+  <div class="fascia apertura-testo">
+    <h1>Diffondere la cultura, in special modo quella musicale.</h1>
+    <p>L’Associazione culturale “Nova Artistudium” è sorta nel 1993 per proseguire l’attività svolta dall’“Artistudium” (1982-1993).</p>
+    <p class="azioni"><a class="bottone" href="#contatti">Contattaci</a> <a class="freccia" href="#cori">Scopri i cori</a></p>
+  </div>
+  <div class="apertura-scena">
+    <svg class="rigo" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 19.2 100 7.2M0 18.4 100 5.4M0 17.6 100 3.6M0 16.8 100 1.8M0 16 100 0"/>
+    </svg>
+    <img src="/assets/img/home/apertura.jpg" srcset="/assets/img/home/apertura-1000.jpg 1000w, /assets/img/home/apertura.jpg 1920w" sizes="(max-width: 700px) 150vw, 100vw" width="1920" height="1280" fetchpriority="high" alt="Il coro Sudcontrocanto in concerto in una chiesa illuminata di rosa e arancio, con il direttore di spalle al centro">
+  </div>
+</section>
+
+<section class="fascia cori" id="cori">
+  <h2>I nostri cori</h2>
+  <ul>
+    {% for c in site.data.cori %}
+    <li>
+      <a href="{{ c.url }}">
+        <img src="{{ c.foto }}" alt="{{ c.alt | escape }}" loading="lazy">
+        <h3>{{ c.nome }}</h3>
+      </a>
+      <p>{{ c.testo }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="corsi">
+  <div class="fascia corsi-griglia">
+    <div class="corsi-invito">
+      <h2>Corsi musicali</h2>
+      <p>Educazione di base, corsi di strumento, musica d’insieme.</p>
+      <p><a class="bottone" href="mailto:info@nova-artistudium.it?subject=Informazioni%20sui%20corsi">Chiedi informazioni</a></p>
+      <p>oppure chiama <a href="tel:+390809189249">080 9189249</a></p>
+    </div>
+    <div class="corsi-elenco">
+      {% assign corsi = site.pages | where: "name", "attivita-didattiche.md" | first %}
+      {{ corsi.content | markdownify }}
+    </div>
+  </div>
+</section>
+
+<section class="fascia dischi">
+  <h2>Ascolta i nostri CD</h2>
+  <ul>
+    {% for d in site.data.cd %}
+    <li><a href="{{ d.url }}">
+      <img src="{{ d.cover }}" width="695" height="695" alt="" loading="lazy">
+      <h3>{{ d.titolo }}</h3>
+      <span>{{ d.anno }}</span>
+    </a></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="concerti">
+  <div class="fascia concerti-riga">
+    <h2>Prossimi concerti</h2>
+    <p>Date, luoghi e locandine sono sulla nostra pagina Facebook.</p>
+    <a class="bottone bottone-chiaro" href="{{ site.facebook }}">Vai alla pagina Facebook</a>
+  </div>
+</section>
+
+<section class="fascia chiusa">
+{{ content }}
+</section>

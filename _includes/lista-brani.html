@@ -1,29 +1,26 @@
-<div class="row ">
-<div class="col-md-8">
-<table class="table table-striped">
-  <thead >
-    <tr>
-      <th scope="col">#</th>
-      <th scope="col">Brano</th>
-      <th scope="col">Autore</th>
-      <th scope="col"></th>
-      <th scope="col"></th>
-    </tr>
-  </thead>
-  <tbody>
-  {% for brano in page.brani %}
-    <tr>
-      <th scope="row">{{forloop.index}}</th>
-      <td>{{brano.nome}}</td>
-      <td>{{brano.autore}}</td>
-      <td>{{brano.estratto}}</td>
-      <td><a href="{{brano.path}}">Ascolta</a></td>
-    </tr>
-  {% endfor %}
-  </tbody>
-</table>
+<div class="disco">
+  <img class="disco-cover" src="{{ page.cover }}" width="695" height="695" alt="Copertina del CD {{ page.title }}">
+  <ol class="brani">
+    {% for brano in page.brani %}
+    <li>
+      <a class="brano" href="{{ brano.path | uri_escape }}">
+        <span class="brano-num" aria-hidden="true">{{ forloop.index }}</span>
+        <span class="brano-testo">
+          <span class="brano-nome">{{ brano.nome }}</span>
+          <span class="brano-autore">{{ brano.autore }}</span>
+          {% if brano.estratto %}<span class="brano-estratto">{{ brano.estratto }}</span>{% endif %}
+        </span>
+        <svg class="brano-icona" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path class="i-play" d="M7 4.5v15l12-7.5z"/><path class="i-pausa" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
 </div>
-<div class="col-md-4">
-    <img class="img-fluid rounded shadow " src="{{page.cover}}" title="{{page.title}}">
-</div>
-</div>
+<section class="lettore" aria-label="Lettore audio" hidden>
+  <div class="fascia lettore-riga">
+    <p class="lettore-titolo" aria-live="polite"></p>
+    <button type="button" class="lettore-prec">Precedente</button>
+    <audio controls preload="none"></audio>
+    <button type="button" class="lettore-succ">Successivo</button>
+  </div>
+</section>

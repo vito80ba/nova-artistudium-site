@@ -1,0 +1,16 @@
+{%- comment -%} Uso: include didascalia.html nome=image.basename {%- endcomment -%}
+{%- assign anno = include.nome | slice: 0, 4 -%}
+{%- assign mm = include.nome | slice: 4, 2 -%}
+{%- assign testo = include.nome | slice: 6, 200 | strip -%}
+{%- assign ultimo = testo | slice: -1, 1 -%}
+{%- if "123456789" contains ultimo -%}
+  {%- assign lung = testo.size | minus: 1 -%}
+  {%- assign testo = testo | slice: 0, lung -%}
+{%- endif -%}
+{%- assign ultimo = testo | slice: -1, 1 -%}
+{%- if ultimo == "-" -%}
+  {%- assign lung = testo.size | minus: 1 -%}
+  {%- assign testo = testo | slice: 0, lung -%}
+{%- endif -%}
+{%- for r in site.data.didascalie -%}{%- assign testo = testo | replace: r.da, r.a -%}{%- endfor -%}
+{{ testo | replace: "-", ", " }}, {{ site.data.mesi[mm] }} {{ anno }}

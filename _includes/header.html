@@ -1,91 +1,26 @@
-<div class="it-header-wrapper it-shadow">
-  <div class="it-nav-wrapper">
-    <div class="it-header-center-wrapper theme-light">
-      <div class="container">
-        <div class="row">
-          <div class="col-12">
-            <div class="it-header-center-content-wrapper">
-              <div class="it-brand-wrapper mt-2 mt-md-0">
-                <a href="/" class="px-md-4">
-                <img src="/assets/svg/logo.svg">
-                
-                </a>
-              </div>
-              <div class="it-right-zone mt-4">
-                <div class="it-socials d-none d-flex">
-                  <span class="d-none d-sm-inline">Seguici su</span>
-                  <ul>
-                    <li>
-                      <a title="pagina facebook" href="https://www.facebook.com/novaartistudium/" aria-label="Facebook" target="_blank">
-                        <svg class="icon">
-                          <use xlink:href="/assets/svg/sprite.svg#it-facebook"></use>
-                        </svg>
-                      </a>
-                    </li>
-                    
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="it-header-navbar-wrapper theme-light-desk">
-      <div class="container">
-        <div class="row">
-          <div class="col-12">
-            <!--start nav-->
-            <nav class="navbar navbar-expand-lg has-megamenu mt-2">
-              <button class="custom-navbar-toggler" type="button" aria-controls="nav03" aria-expanded="false" aria-label="Toggle navigation" data-target="#nav03">
-                <svg class="icon">
-                  <use xlink:href="/assets/svg/sprite.svg#it-burger"></use>
-                </svg>
-              </button>
-              <div class="navbar-collapsable" id="nav03" style="display: none;">
-                <div class="overlay" style="display: none;"></div>
-                <div class="close-div sr-only">
-                  <button class="btn close-menu" type="button"><span class="it-close"></span>close</button>
-                </div>
-                <div class="menu-wrapper ">
-                  <ul class="navbar-nav">
-                    <li class="nav-item "><a class="nav-link {% if page.name=='lassociazione.md'%}active{%endif%}" href="/lassociazione/"><span>Associazione </span><span class="sr-only">current</span></a></li>
-                    <li class="nav-item"><a class="nav-link {% if page.name=='attivita-didattiche.md'%}active{%endif%}" href="/attivita-didattiche/"><span>Attività didattiche</span></a></li>
-                    <li class="nav-item"><a class="nav-link {% if page.name=='produzioni-artistiche.md'%}active{%endif%}" href="/produzioni-artistiche/"><span>Produzioni artistiche</span></a></li>
-                    
-                    <li class="nav-item dropdown megamenu ">
-                  <a class="nav-link dropdown-toggle {% if page.name contains 'coro-'%}active{%endif%}" href="#" data-toggle="dropdown" aria-expanded="false">
-                    <span>Cori</span>
-                    <svg class="icon icon-xs">
-                      <use xlink:href="/assets/svg/sprite.svg#it-expand"></use>
-                    </svg>
-                  </a>
-                  <div class="dropdown-menu w-md-50 my-md-0 mx-md-auto">
-                    <div class="row">
-                      <div class="col-12 ">
-                        <div class="link-list-wrapper">
-                          <ul class="link-list">
-                            <li><a class="list-item" href="/coro-di-voci-bianche/"><span>Coro di voci bianche</span></a></li>
-                            <li><a class="list-item" href="/coro-giovanile-imelda-cowdrey/"><span>Coro giovanile Imelda Cowdrey </span></a></li>
-                            <li><a class="list-item" href="/coro-sudcontrocanto/"><span>Coro Sudcontrocanto</span></a></li>
-                          </ul>
-                        </div>
-                      </div>
-                      
-                    </div>
-                  </div>
-                </li>
-                    <li class="nav-item"><a class="nav-link {% if page.name=='tutti-gli-eventi.md'%}active{%endif%}" href="/eventi/"><span>Eventi</span></a></li>
-                    <li class="nav-item"><a class="nav-link {% if page.name=='multimedia.md'%}active{%endif%}" href="/multimedia/"><span>Multimedia</span></a></li>
-                    <li class="nav-item"><a class="nav-link {% if page.name=='trasparenza.md'%}active{%endif%}" href="/lassociazione/trasparenza/"><span>Trasparenza</span></a></li>
-                    
-                  </ul>
-                </div>
-              </div>
-            </nav>
-          </div>
-        </div>
-      </div>
-    </div>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<header class="testata">
+  <div class="fascia testata-riga">
+    <a class="marchio" href="/"><img src="/assets/svg/logo.svg" width="270" height="78" alt="Nova Artistudium, associazione culturale: vai alla home"></a>
+    <button class="menu-apri" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Principale">
+      <ul>
+        <li><a href="/lassociazione/"{% if page.url == '/lassociazione/' %} aria-current="page"{% endif %}>Associazione</a></li>
+        <li>
+          <details class="menu-cori">
+            <summary{% if page.url contains '/coro-' %} class="attivo"{% endif %}>Cori</summary>
+            <ul>
+              {% for c in site.data.cori %}
+              <li><a href="{{ c.url }}"{% if page.url == c.url %} aria-current="page"{% endif %}>{{ c.nome }}</a></li>
+              {% endfor %}
+            </ul>
+          </details>
+        </li>
+        <li><a href="/attivita-didattiche/"{% if page.url == '/attivita-didattiche/' %} aria-current="page"{% endif %}>Corsi</a></li>
+        <li><a href="/produzioni-artistiche/"{% if page.url == '/produzioni-artistiche/' %} aria-current="page"{% endif %}>Produzioni</a></li>
+        <li><a href="/multimedia/"{% if page.url == '/multimedia/' %} aria-current="page"{% elsif page.url contains '/galleria-' or page.url contains '/cd-' %} class="attivo"{% endif %}>Ascolta e guarda</a></li>
+        <li><a href="#contatti">Contatti</a></li>
+      </ul>
+    </nav>
   </div>
-</div><!--/ it-header-wrapper-->
+</header>

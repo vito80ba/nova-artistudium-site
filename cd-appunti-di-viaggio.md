@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Appunti di viaggio (1999)
-disabilita_colonna: true
+larga: true
 cover: "/assets/img/cover-appunti-di-viaggio.jpg"
 brani:
     - nome: Magnificat anima mea
@@ -25,7 +25,7 @@ brani:
       estratto: Credo in Do magg. per coro, archi e b.c.
       path: "/assets/audio/appunti-di-viaggio/Vivaldi - Credo in unum Deum -Gloria.mp3"
     - nome: Ave Verum
-      autore: Wolfgang A, Mozart (1756-1791)
+      autore: Wolfgang A. Mozart (1756-1791)
       estratto:
       path: "/assets/audio/appunti-di-viaggio/Mozart - Ave Verum.mp3"
     - nome: Stabat Mater dolorosa
@@ -40,8 +40,8 @@ brani:
       autore: Pasquale La Rotella (1885-1963)
       estratto: Stabat Mater , per soli, coro e orchestra
       path: "/assets/audio/appunti-di-viaggio/La Rotella - Quando corpus morietur.mp3"
-    - nome: Taffelied 
-      autore: Johannes Brhams (1833-1897)
+    - nome: Tafellied
+      autore: Johannes Brahms (1833-1897)
       estratto: 
       path: "/assets/audio/appunti-di-viaggio/Brahms - Taffelied.mp3"
     - nome: Dieu! qu'il la fait bon regarder!
@@ -57,19 +57,19 @@ brani:
       estratto: Trois Chansons de C. D'Orléans, per coro a cappella
       path: "/assets/audio/appunti-di-viaggio/Debussy - Yver -Trois Chansons.mp3"
     - nome: Zadala mamka
-      autore: Bela Bartòk (1881-1945)
+      autore: Béla Bartók (1881-1945)
       estratto: Four Slovak Folk Songs
       path: "/assets/audio/appunti-di-viaggio/Bartok - Zadala -Four Slovak Folk Songs.mp3"
     - nome: Naholi, naholi
-      autore: Bela Bartòk (1881-1945)
+      autore: Béla Bartók (1881-1945)
       estratto: Four Slovak Folk Songs
       path: "/assets/audio/appunti-di-viaggio/Bartok - Naholi -Four Slovak Folk Songs.mp3"
     - nome: Rada pila, rada jedia
-      autore: Bela Bartòk (1881-1945)
+      autore: Béla Bartók (1881-1945)
       estratto: Four Slovak Folk Songs
       path: "/assets/audio/appunti-di-viaggio/Bartok - Rada pila -Four Slovak Folk Songs.mp3"
     - nome: Gajdujte, gajdence
-      autore: Bela Bartòk (1881-1945)
+      autore: Béla Bartók (1881-1945)
       estratto: Four Slovak Folk Songs
       path: "/assets/audio/appunti-di-viaggio/Bartok - Gajdujte -Four Slovak Folk Songs.mp3"
     - nome: Il tram numero sei
